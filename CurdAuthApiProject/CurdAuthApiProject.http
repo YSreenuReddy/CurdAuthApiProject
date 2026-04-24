@@ -1,0 +1,6 @@
+@CurdAuthApiProject_HostAddress = http://localhost:5211
+
+GET {{CurdAuthApiProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
